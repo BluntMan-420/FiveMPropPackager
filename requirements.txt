@@ -1,0 +1,4 @@
+pywinauto
+pyinstaller
+tkinterdnd2
+ttkbootstrap

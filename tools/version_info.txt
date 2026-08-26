@@ -1,0 +1,38 @@
+# UTF-8
+#
+# Version resource embedded into FiveMPropPackager.exe by PyInstaller's
+# --version-file flag (see build.ps1). Shows up in Windows Explorer's
+# file Properties > Details tab -- travels with the exe itself even if
+# it's shared without the rest of the repo.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'040904B0',
+          [
+            StringStruct(u'CompanyName', u'.bluntman420.'),
+            StringStruct(u'FileDescription', u'FiveM Prop Packager'),
+            StringStruct(u'FileVersion', u'1.0.0.0'),
+            StringStruct(u'InternalName', u'FiveMPropPackager'),
+            StringStruct(u'LegalCopyright', u'Copyright (c) 2026 .bluntman420. All Rights Reserved.'),
+            StringStruct(u'OriginalFilename', u'FiveMPropPackager.exe'),
+            StringStruct(u'ProductName', u'FiveM Prop Packager'),
+            StringStruct(u'ProductVersion', u'1.0.0.0'),
+          ],
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])]),
+  ],
+)
